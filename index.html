@@ -89,9 +89,7 @@
       border-color: var(--green);
       color: #052e16;
     }
-    .icon-btn.muted {
-      opacity: 0.65;
-    }
+    .icon-btn.muted { opacity: 0.65; }
 
     /* General 2h Timer Bar */
     .general-timer {
@@ -117,10 +115,7 @@
       color: #cbd5e1;
       display: block;
     }
-    .timer-btns {
-      display: flex;
-      gap: 6px;
-    }
+    .timer-btns { display: flex; gap: 6px; }
     .t-btn {
       border: none;
       border-radius: 9px;
@@ -136,11 +131,7 @@
     .t-btn.sec { background: rgba(255,255,255,0.18); color: #fff; }
 
     /* Container */
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 12px;
-    }
+    .container { max-width: 720px; margin: 0 auto; padding: 12px; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
 
@@ -162,10 +153,7 @@
       justify-content: space-between;
       gap: 8px;
     }
-    .section-card {
-      padding: 0;
-      overflow: hidden;
-    }
+    .section-card { padding: 0; overflow: hidden; }
     .section-head {
       display: flex;
       align-items: center;
@@ -175,19 +163,12 @@
       border-bottom: 1px solid var(--line);
       gap: 8px;
     }
-    .section-head h3 {
-      margin: 0;
-      font-size: 14px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
+    .section-head h3 { margin: 0; font-size: 14px; font-weight: 800; display: flex; align-items: center; gap: 6px; }
     .section-body { padding: 10px; }
 
     /* Inputs & Buttons */
     label { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 4px; }
-    input[type="text"], input[type="number"], input[type="date"], select, textarea {
+    input[type="text"], input[type="url"], input[type="number"], input[type="date"], select, textarea {
       width: 100%;
       border: 1px solid var(--line);
       border-radius: 10px;
@@ -198,10 +179,7 @@
       color: var(--ink);
     }
     textarea { min-height: 60px; resize: vertical; }
-    input:focus, select:focus, textarea:focus {
-      outline: 2px solid #93c5fd;
-      border-color: var(--primary);
-    }
+    input:focus, select:focus, textarea:focus { outline: 2px solid #93c5fd; border-color: var(--primary); }
 
     .btn {
       border: none;
@@ -215,6 +193,7 @@
       justify-content: center;
       gap: 6px;
     }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:active { background: var(--primary-dark); }
     .btn-accent { background: var(--accent); color: #0f172a; }
@@ -228,12 +207,7 @@
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 
     /* Attendance Grid */
-    .attendance-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 7px;
-      margin-top: 6px;
-    }
+    .attendance-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; margin-top: 6px; }
     .att-item {
       display: flex;
       align-items: center;
@@ -247,11 +221,7 @@
       font-weight: 600;
       user-select: none;
     }
-    .att-item.present {
-      background: var(--green-soft);
-      border-color: #6ee7b7;
-      color: #065f46;
-    }
+    .att-item.present { background: var(--green-soft); border-color: #6ee7b7; color: #065f46; }
     .att-item input { width: 17px; height: 17px; accent-color: var(--green); margin: 0; }
 
     /* Badge */
@@ -270,24 +240,11 @@
     .badge-blue { background: #dbeafe; color: #1e40af; }
     .badge-green { background: var(--green-soft); color: #065f46; }
     .badge-amber { background: var(--accent-soft); color: #92400e; }
-    .badge-red { background: var(--red-soft); color: #991b1b; }
 
     /* Exercise Card */
-    .exo-card {
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 10px;
-      background: #fff;
-      margin-bottom: 10px;
-    }
+    .exo-card { border: 1px solid var(--line); border-radius: 12px; padding: 10px; background: #fff; margin-bottom: 10px; }
     .exo-card:last-child { margin-bottom: 0; }
-    .exo-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
+    .exo-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 6px; }
     .exo-title { font-size: 15px; font-weight: 800; color: var(--ink); }
     .exo-meta { font-size: 12px; color: var(--muted); margin-bottom: 6px; line-height: 1.4; }
     .exo-timer {
@@ -303,246 +260,83 @@
     }
     .exo-timer.running { background: #eff6ff; border-color: #93c5fd; }
     .exo-timer.done { background: var(--red-soft); border-color: #fca5a5; }
-    .exo-clock {
-      font-variant-numeric: tabular-nums;
-      font-size: 18px;
-      font-weight: 800;
-    }
+    .exo-clock { font-variant-numeric: tabular-nums; font-size: 18px; font-weight: 800; }
 
-    /* Challenge Scoring (Ratio X/N & Max count) */
-    .challenge-box {
-      background: #fffbeb;
-      border: 1px solid #fde68a;
-      border-radius: 10px;
-      padding: 10px;
-      margin-top: 8px;
-    }
-    .challenge-cfg {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6px;
-      margin-bottom: 8px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid #fde68a;
-    }
-    .challenge-cfg input, .challenge-cfg select {
-      padding: 6px 8px;
-      font-size: 12px;
-      border-color: #fcd34d;
-    }
-    .score-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 6px 0;
-      border-bottom: 1px solid #fef3c7;
-    }
+    /* Challenge Scoring */
+    .challenge-box { background: #fffbeb; border: 1px solid #fde68a; border-radius: 10px; padding: 10px; margin-top: 8px; }
+    .challenge-cfg { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid #fde68a; }
+    .challenge-cfg input, .challenge-cfg select { padding: 6px 8px; font-size: 12px; border-color: #fcd34d; }
+    .score-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #fef3c7; }
     .score-row:last-child { border-bottom: none; }
-    .score-input-group {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
-    .score-num {
-      width: 58px !important;
-      padding: 5px 6px !important;
-      font-size: 14px !important;
-      font-weight: 800;
-      text-align: center;
-      border-color: #fcd34d !important;
-    }
+    .score-input-group { display: flex; align-items: center; gap: 5px; }
+    .score-num { width: 58px !important; padding: 5px 6px !important; font-size: 14px !important; font-weight: 800; text-align: center; border-color: #fcd34d !important; }
     .step-btn {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      border: 1px solid #fcd34d;
-      background: #fff;
-      color: #92400e;
-      font-weight: 800;
-      font-size: 15px;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      padding: 0;
+      width: 28px; height: 28px; border-radius: 8px; border: 1px solid #fcd34d; background: #fff; color: #92400e;
+      font-weight: 800; font-size: 15px; cursor: pointer; display: grid; place-items: center; padding: 0;
     }
     .step-btn:active { background: #fef3c7; }
-    .converted-stars {
-      min-width: 78px;
-      text-align: right;
-      font-size: 12px;
-      font-weight: 800;
-      color: #b45309;
-      font-variant-numeric: tabular-nums;
-    }
+    .converted-stars { min-width: 72px; text-align: right; font-size: 12px; font-weight: 800; color: #b45309; font-variant-numeric: tabular-nums; }
 
     /* Teams */
-    .size-toggle {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-    }
+    .size-toggle { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
     .size-btn {
-      border: 1px solid var(--line);
-      background: var(--surface-2);
-      color: var(--ink);
-      border-radius: 10px;
-      padding: 10px 6px;
-      font-size: 14px;
-      font-weight: 800;
-      cursor: pointer;
+      border: 1px solid var(--line); background: var(--surface-2); color: var(--ink);
+      border-radius: 10px; padding: 10px 6px; font-size: 14px; font-weight: 800; cursor: pointer;
     }
-    .size-btn.active {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
-    }
-    .round-card {
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 10px;
-      background: #fff;
-      margin-bottom: 10px;
-    }
-    .team-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-      gap: 8px;
-      margin-top: 8px;
-    }
-    .team-chip {
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      padding: 8px;
-      background: var(--surface-2);
-    }
-    .team-chip-title {
-      font-size: 11px;
-      font-weight: 800;
-      color: var(--primary);
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-    .team-chip-members {
-      font-size: 13px;
-      font-weight: 600;
-      line-height: 1.4;
-    }
+    .size-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .round-card { border: 1px solid var(--line); border-radius: 12px; padding: 10px; background: #fff; margin-bottom: 10px; }
+    .team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin-top: 8px; }
+    .team-chip { border: 1px solid #cbd5e1; border-radius: 10px; padding: 8px; background: var(--surface-2); }
+    .team-chip-title { font-size: 11px; font-weight: 800; color: var(--primary); text-transform: uppercase; margin-bottom: 4px; }
+    .team-chip-members { font-size: 13px; font-weight: 600; line-height: 1.4; }
 
     /* Players Progress */
-    .skill-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 7px 0;
-      border-bottom: 1px solid var(--line);
-    }
+    .skill-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--line); }
     .skill-row:last-of-type { border-bottom: none; }
     .skill-name { font-size: 13px; font-weight: 700; }
-    .star-display {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      white-space: nowrap;
-    }
-    .star-icons {
-      font-size: 15px;
-      letter-spacing: 1px;
-      color: #d97706;
-    }
+    .star-display { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .star-icons { font-size: 15px; letter-spacing: 1px; color: #d97706; }
     .star-icons .empty { color: #cbd5e1; }
-    .star-val {
-      font-size: 13px;
-      font-weight: 800;
-      color: var(--ink);
-      min-width: 34px;
-      text-align: right;
-      font-variant-numeric: tabular-nums;
-    }
+    .star-val { font-size: 13px; font-weight: 800; color: var(--ink); min-width: 34px; text-align: right; font-variant-numeric: tabular-nums; }
 
     /* Bottom Navigation */
     .bottom-nav {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      z-index: 40;
-      background: #fff;
-      border-top: 1px solid var(--line);
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: #fff; border-top: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(4, 1fr);
       padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
       box-shadow: 0 -4px 14px rgba(15, 23, 42, 0.06);
     }
     .nav-btn {
-      border: none;
-      background: none;
-      padding: 6px 4px;
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--muted);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 3px;
-      cursor: pointer;
-      border-radius: 10px;
+      border: none; background: none; padding: 6px 4px; font-size: 11px; font-weight: 700; color: var(--muted);
+      display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; border-radius: 10px;
     }
     .nav-btn .ico { font-size: 18px; line-height: 1; }
     .nav-btn.active { color: var(--primary); background: #eff6ff; }
 
     /* Modal */
     .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.55);
-      z-index: 60;
-      display: none;
-      align-items: flex-end;
-      justify-content: center;
-      padding: 12px;
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); z-index: 60;
+      display: none; align-items: flex-end; justify-content: center; padding: 12px;
     }
     .modal-backdrop.open { display: flex; }
     .modal {
-      width: 100%;
-      max-width: 560px;
-      max-height: 90vh;
-      overflow-y: auto;
-      background: #fff;
-      border-radius: 18px;
-      padding: 16px;
-      box-shadow: 0 20px 50px rgba(15,23,42,0.3);
+      width: 100%; max-width: 560px; max-height: 90vh; overflow-y: auto;
+      background: #fff; border-radius: 18px; padding: 16px; box-shadow: 0 20px 50px rgba(15,23,42,0.3);
     }
     .modal h3 { margin: 0 0 12px; font-size: 16px; }
     .field { margin-bottom: 10px; }
 
     /* Toast */
     .toast {
-      position: fixed;
-      top: 112px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: #0f172a;
-      color: #fff;
-      padding: 9px 14px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-      z-index: 80;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.2s ease;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      position: fixed; top: 112px; left: 50%; transform: translateX(-50%);
+      background: #0f172a; color: #fff; padding: 9px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 700; z-index: 80; opacity: 0; pointer-events: none;
+      transition: opacity 0.2s ease; box-shadow: 0 8px 24px rgba(0,0,0,0.25); max-width: 92vw; text-align: center;
     }
     .toast.show { opacity: 1; }
 
-    .empty-state {
-      text-align: center;
-      color: var(--muted);
-      font-size: 13px;
-      padding: 14px 8px;
-    }
+    .empty-state { text-align: center; color: var(--muted); font-size: 13px; padding: 14px 8px; }
     .muted-text { font-size: 12px; color: var(--muted); }
   </style>
 </head>
@@ -582,7 +376,6 @@
     <!-- ONGLET SEANCE -->
     <section id="tab-seance" class="tab-panel active">
 
-      <!-- Prepared session selector & Date -->
       <div class="card">
         <div class="card-title">
           <span>📋 Séance préparée</span>
@@ -602,9 +395,9 @@
             <input type="date" id="session-date" onchange="updateSessionDate(this.value)" />
           </div>
         </div>
-        <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;">
+        <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
           <span class="badge badge-blue" id="total-duration-badge">Durée prévue : 120 min</span>
-          <span class="muted-text">Auto-sauvegarde brouillon active</span>
+          <button class="btn btn-outline btn-sm" type="button" onclick="syncFromGoogleSheets()">⬇ Sync Google Sheets</button>
         </div>
       </div>
 
@@ -624,13 +417,16 @@
       <!-- 6 Sections container -->
       <div id="sections-container"></div>
 
-      <!-- Save session button -->
+      <!-- Save session & Google Sheets sync -->
       <div class="card" style="background:linear-gradient(135deg,#eff6ff,#dbeafe);border-color:#93c5fd;">
         <button class="btn btn-primary btn-block" style="padding:13px;font-size:15px;" type="button" onclick="saveCurrentSession()">
-          💾 Sauvegarder la séance
+          💾 Sauvegarder la séance (local)
+        </button>
+        <button class="btn btn-green btn-block" style="margin-top:8px;padding:12px;font-size:14px;" type="button" id="btn-send-gsheet" onclick="sendSessionToGoogleSheets()">
+          ☁ Envoyer vers Google Sheets / Drive
         </button>
         <div class="muted-text" style="text-align:center;margin-top:6px;">
-          Enregistre la séance, les présences, les notes, les équipes générées et les résultats Défi / Challenge.
+          Archive la séance en local et l'envoie dans votre Google Sheet privé (+ backup JSON dans Drive).
         </div>
       </div>
     </section>
@@ -673,7 +469,7 @@
         </div>
         <div class="muted-text" style="color:#a16207;margin-top:4px;line-height:1.45;">
           • <strong>Mode Réussites (X sur N)</strong> : ex. <code>8 / 10</code> → <strong>4.0 ★</strong>, <code>3 / 5</code> → <strong>3.0 ★</strong>.<br/>
-          • <strong>Mode Maximum</strong> (passes, manchettes, services) : si vous indiquez un <em>objectif 5★</em> (ex. 20), le score est rapporté à cet objectif ; sinon il est converti par rapport au <strong>meilleur score du jour</strong> (= 5.0 ★).
+          • <strong>Mode Maximum</strong> (passes, manchettes, services) : si un <em>palier 5★</em> est renseigné, le score est rapporté à ce palier ; sinon il est converti par rapport au <strong>meilleur score du défi</strong> (= 5.0 ★).
         </div>
       </div>
       <div id="players-progress-container"></div>
@@ -681,10 +477,29 @@
 
     <!-- ONGLET HISTORIQUE -->
     <section id="tab-historique" class="tab-panel">
-      <div class="card">
+
+      <!-- Google Sheets / Drive connection -->
+      <div class="card" style="border-color:#6ee7b7;background:#ecfdf5;">
         <div class="card-title">
-          <span>🗂️ Sauvegarde & Transfert</span>
+          <span>☁ Connexion Google Sheets / Drive</span>
+          <span class="badge badge-green" id="gsheet-status-badge">Non connecté</span>
         </div>
+        <div class="field">
+          <label for="gsheet-url">URL Web App Google Apps Script</label>
+          <input type="url" id="gsheet-url" placeholder="https://script.google.com/macros/s/.../exec" onchange="saveSheetUrl(this.value)" />
+        </div>
+        <div class="grid-2">
+          <button class="btn btn-primary" type="button" id="btn-pull-gsheet" onclick="syncFromGoogleSheets()">⬇ Charger séances & suivi</button>
+          <button class="btn btn-green" type="button" onclick="sendSessionToGoogleSheets()">⬆ Envoyer la séance</button>
+        </div>
+        <div class="muted-text" style="margin-top:8px;color:#065f46;" id="gsheet-last-sync">
+          Charge les 4 onglets (<code>Exercices</code>, <code>Presences</code>, <code>Resultats_Defis</code>, <code>Suivi_Joueuses</code>) depuis votre Google Drive.
+        </div>
+      </div>
+
+      <!-- Local JSON Backup -->
+      <div class="card">
+        <div class="card-title"><span>🗂️ Sauvegarde locale (secours JSON)</span></div>
         <div class="grid-2">
           <button class="btn btn-outline" type="button" onclick="exportAllData()">⬇ Exporter JSON</button>
           <label class="btn btn-outline" style="margin:0;cursor:pointer;text-transform:none;font-size:13px;color:var(--ink);">
@@ -692,10 +507,8 @@
             <input type="file" accept=".json,application/json" style="display:none;" onchange="importAllData(event)" />
           </label>
         </div>
-        <div class="muted-text" style="margin-top:8px;">
-          Utilisez l'export/import JSON pour transférer vos séances préparées entre votre ordinateur et votre téléphone.
-        </div>
       </div>
+
       <div id="history-container"></div>
     </section>
 
@@ -752,7 +565,6 @@
         <input type="number" id="exo-duration" min="1" max="120" value="15" />
       </div>
 
-      <!-- Challenge Scoring Configuration -->
       <div id="exo-challenge-cat-wrap" style="display:none;background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:10px;margin-bottom:10px;">
         <div class="field">
           <label for="exo-skill-cat">Compétence évaluée (Défi / Challenge)</label>
@@ -790,7 +602,7 @@
   <div class="toast" id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'volley_m11_coach_v3';
+    const STORAGE_KEY = 'volley_m11_coach_v4';
 
     const SECTIONS = [
       { id: 'echauffement', label: 'Échauffement', icon: '🔥' },
@@ -820,16 +632,14 @@
 
     function todayISO() {
       const d = new Date();
-      const y = d.getFullYear();
-      const m = String(d.getMonth() + 1).padStart(2, '0');
-      const day = String(d.getDate()).padStart(2, '0');
-      return `${y}-${m}-${day}`;
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     }
 
     function createDefaultTemplate() {
       return {
         id: 'tpl_default',
         name: 'Séance M11 Type (2h)',
+        date: todayISO(),
         exercises: [
           {
             id: 'ex_1', section: 'echauffement',
@@ -901,7 +711,9 @@
         history: [],
         soundEnabled: true,
         selectedTeamExerciseId: tpl.exercises[0].id,
-        teamSize: 2
+        teamSize: 2,
+        googleSheetUrl: 'https://script.google.com/macros/s/AKfycbz-VtG6LYctLUKJkyKxqar0yGDpT5fwnnmVKNj4pwQK4Z_bSEUgV1s9tK14DliuH5rA/exec',
+        lastSyncAt: ''
       };
     }
 
@@ -914,22 +726,23 @@
 
     function loadState() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('volley_m11_coach_v2');
+        const raw = localStorage.getItem(STORAGE_KEY)
+          || localStorage.getItem('volley_m11_coach_v3')
+          || localStorage.getItem('volley_m11_coach_v2');
         if (!raw) return createInitialState();
         const parsed = JSON.parse(raw);
         if (!parsed.templates || !parsed.templates.length) return createInitialState();
-        return Object.assign(createInitialState(), parsed);
+        const merged = Object.assign(createInitialState(), parsed);
+        if (!merged.googleSheetUrl) merged.googleSheetUrl = 'https://script.google.com/macros/s/AKfycbz-VtG6LYctLUKJkyKxqar0yGDpT5fwnnmVKNj4pwQK4Z_bSEUgV1s9tK14DliuH5rA/exec';
+        return merged;
       } catch (e) {
         return createInitialState();
       }
     }
 
     function saveState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (e) {
-        console.warn('Impossible de sauvegarder dans localStorage', e);
-      }
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+      catch (e) { console.warn('Impossible de sauvegarder dans localStorage', e); }
     }
 
     function getActiveTemplate() {
@@ -946,7 +759,7 @@
       el.textContent = msg;
       el.classList.add('show');
       clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => el.classList.remove('show'), 2200);
+      showToast._t = setTimeout(() => el.classList.remove('show'), 2600);
     }
 
     function escapeHtml(str) {
@@ -961,10 +774,7 @@
     function getExerciseReferenceMax(ex) {
       const mode = ex.evalMode || 'ratio';
       const target = Number(ex.evalTarget);
-      if (mode === 'ratio') {
-        return target > 0 ? target : 10;
-      }
-      // Mode maximum : si un palier 5★ est défini, on l'utilise ; sinon le meilleur score de l'exercice
+      if (mode === 'ratio') return target > 0 ? target : 10;
       if (target > 0) return target;
       const scores = Object.values(ex.challengeScores || {})
         .map(v => Number(v))
@@ -975,23 +785,18 @@
 
     function computeExerciseStarScore(ex, playerId) {
       const rawMap = ex.challengeScores || {};
-      if (!(playerId in rawMap) || rawMap[playerId] === '' || rawMap[playerId] === null || rawMap[playerId] === undefined) {
-        return null;
-      }
+      if (!(playerId in rawMap) || rawMap[playerId] === '' || rawMap[playerId] === null || rawMap[playerId] === undefined) return null;
       const val = Number(rawMap[playerId]);
       if (isNaN(val) || val < 0) return null;
       const ref = getExerciseReferenceMax(ex);
       if (ref <= 0) return val === 0 ? 0 : null;
-      const rating = Math.min(5, Math.max(0, (val / ref) * 5));
-      return Math.round(rating * 10) / 10;
+      return Math.round(Math.min(5, Math.max(0, (val / ref) * 5)) * 10) / 10;
     }
 
     function renderStarString(rating) {
       const full = Math.round(rating);
       let out = '';
-      for (let i = 1; i <= 5; i++) {
-        out += i <= full ? '★' : '<span class="empty">★</span>';
-      }
+      for (let i = 1; i <= 5; i++) out += i <= full ? '★' : '<span class="empty">★</span>';
       return out;
     }
 
@@ -1025,36 +830,23 @@
       try {
         if (wakeLock) return;
         wakeLock = await navigator.wakeLock.request('screen');
-        wakeLock.addEventListener('release', () => {
-          wakeLock = null;
-          updateHeaderButtons();
-        });
+        wakeLock.addEventListener('release', () => { wakeLock = null; updateHeaderButtons(); });
         updateHeaderButtons();
-      } catch (e) {
-        wakeLock = null;
-        updateHeaderButtons();
-      }
+      } catch (e) { wakeLock = null; updateHeaderButtons(); }
     }
 
     function releaseWakeLock() {
-      if (wakeLock) {
-        wakeLock.release().catch(() => {});
-        wakeLock = null;
-      }
+      if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; }
       updateHeaderButtons();
     }
 
     function anyTimerRunning() {
-      if (generalTimer.running) return true;
-      return Object.values(exerciseTimers).some(t => t.running);
+      return generalTimer.running || Object.values(exerciseTimers).some(t => t.running);
     }
 
     function syncAutoWakeLock() {
-      if (wakeLockWanted || anyTimerRunning()) {
-        requestWakeLock();
-      } else {
-        releaseWakeLock();
-      }
+      if (wakeLockWanted || anyTimerRunning()) requestWakeLock();
+      else releaseWakeLock();
     }
 
     function toggleWakeLock() {
@@ -1063,20 +855,13 @@
         return;
       }
       wakeLockWanted = !wakeLockWanted;
-      if (wakeLockWanted) {
-        requestWakeLock();
-        showToast('Écran maintenu allumé');
-      } else {
-        if (!anyTimerRunning()) releaseWakeLock();
-        showToast('Veille auto rétablie');
-      }
+      if (wakeLockWanted) { requestWakeLock(); showToast('Écran maintenu allumé'); }
+      else { if (!anyTimerRunning()) releaseWakeLock(); showToast('Veille auto rétablie'); }
       updateHeaderButtons();
     }
 
     document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible' && (wakeLockWanted || anyTimerRunning())) {
-        requestWakeLock();
-      }
+      if (document.visibilityState === 'visible' && (wakeLockWanted || anyTimerRunning())) requestWakeLock();
     });
 
     function updateHeaderButtons() {
@@ -1094,9 +879,7 @@
     function switchTab(tabId) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
       document.getElementById('tab-' + tabId).classList.add('active');
-      document.querySelectorAll('.nav-btn').forEach(b => {
-        b.classList.toggle('active', b.dataset.tab === tabId);
-      });
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
       if (tabId === 'equipes') renderTeamsTab();
       if (tabId === 'progres') renderPlayersProgress();
       if (tabId === 'historique') renderHistory();
@@ -1105,29 +888,18 @@
     /* -------- General 2h Timer -------- */
     function fmtHMS(sec) {
       const s = Math.max(0, Math.floor(sec));
-      const h = Math.floor(s / 3600);
-      const m = Math.floor((s % 3600) / 60);
-      const r = s % 60;
-      return `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(r).padStart(2,'0')}`;
+      return `${String(Math.floor(s/3600)).padStart(2,'0')}:${String(Math.floor((s%3600)/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
     }
-
     function fmtMS(sec) {
       const s = Math.max(0, Math.floor(sec));
-      const m = Math.floor(s / 60);
-      const r = s % 60;
-      return `${String(m).padStart(2,'0')}:${String(r).padStart(2,'0')}`;
+      return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
     }
 
     function updateGeneralTimerUI() {
       document.getElementById('general-timer-display').textContent = fmtHMS(generalTimer.remainingSec);
       const btn = document.getElementById('btn-gen-toggle');
-      if (generalTimer.running) {
-        btn.textContent = '⏸ Pause';
-        btn.className = 't-btn pause';
-      } else {
-        btn.textContent = '▶ Démarrer';
-        btn.className = 't-btn play';
-      }
+      btn.textContent = generalTimer.running ? '⏸ Pause' : '▶ Démarrer';
+      btn.className = 't-btn ' + (generalTimer.running ? 'pause' : 'play');
     }
 
     function toggleGeneralTimer() {
@@ -1143,8 +915,7 @@
             generalTimer.remainingSec = 0;
             clearInterval(generalTimer.intervalId);
             generalTimer.running = false;
-            playBeep(880, 0.5);
-            setTimeout(() => playBeep(660, 0.5), 350);
+            playBeep(880, 0.5); setTimeout(() => playBeep(660, 0.5), 350);
             showToast('Fin des 2 heures de séance !');
             syncAutoWakeLock();
           }
@@ -1166,37 +937,24 @@
     /* -------- Exercise Timers -------- */
     function getExTimer(ex) {
       if (!exerciseTimers[ex.id]) {
-        exerciseTimers[ex.id] = {
-          remainingSec: (Number(ex.durationMin) || 10) * 60,
-          running: false,
-          intervalId: null,
-          done: false
-        };
+        exerciseTimers[ex.id] = { remainingSec: (Number(ex.durationMin) || 10) * 60, running: false, intervalId: null, done: false };
       }
       return exerciseTimers[ex.id];
     }
 
     function toggleExTimer(exId) {
-      const tpl = getActiveTemplate();
-      const ex = tpl.exercises.find(e => e.id === exId);
+      const ex = getActiveTemplate().exercises.find(e => e.id === exId);
       if (!ex) return;
       const t = getExTimer(ex);
-      if (t.running) {
-        clearInterval(t.intervalId);
-        t.running = false;
-      } else {
+      if (t.running) { clearInterval(t.intervalId); t.running = false; }
+      else {
         if (t.remainingSec <= 0) t.remainingSec = (Number(ex.durationMin) || 10) * 60;
-        t.done = false;
-        t.running = true;
+        t.done = false; t.running = true;
         t.intervalId = setInterval(() => {
           t.remainingSec -= 1;
           if (t.remainingSec <= 0) {
-            t.remainingSec = 0;
-            clearInterval(t.intervalId);
-            t.running = false;
-            t.done = true;
-            playBeep(980, 0.3);
-            setTimeout(() => playBeep(980, 0.3), 350);
+            t.remainingSec = 0; clearInterval(t.intervalId); t.running = false; t.done = true;
+            playBeep(980, 0.3); setTimeout(() => playBeep(980, 0.3), 350);
             showToast('Terminé : ' + ex.name);
             syncAutoWakeLock();
           }
@@ -1208,25 +966,19 @@
     }
 
     function resetExTimer(exId) {
-      const tpl = getActiveTemplate();
-      const ex = tpl.exercises.find(e => e.id === exId);
+      const ex = getActiveTemplate().exercises.find(e => e.id === exId);
       if (!ex) return;
       const t = getExTimer(ex);
       clearInterval(t.intervalId);
-      t.running = false;
-      t.done = false;
-      t.remainingSec = (Number(ex.durationMin) || 10) * 60;
-      updateExTimerDOM(exId);
-      syncAutoWakeLock();
+      t.running = false; t.done = false; t.remainingSec = (Number(ex.durationMin) || 10) * 60;
+      updateExTimerDOM(exId); syncAutoWakeLock();
     }
 
     function addExTimerMinute(exId) {
-      const tpl = getActiveTemplate();
-      const ex = tpl.exercises.find(e => e.id === exId);
+      const ex = getActiveTemplate().exercises.find(e => e.id === exId);
       if (!ex) return;
       const t = getExTimer(ex);
-      t.remainingSec += 60;
-      t.done = false;
+      t.remainingSec += 60; t.done = false;
       updateExTimerDOM(exId);
     }
 
@@ -1247,9 +999,10 @@
     /* -------- Templates Management -------- */
     function renderTemplateSelect() {
       const sel = document.getElementById('template-select');
-      sel.innerHTML = state.templates.map(t =>
-        `<option value="${escapeHtml(t.id)}" ${t.id === state.activeTemplateId ? 'selected' : ''}>${escapeHtml(t.name)}</option>`
-      ).join('');
+      sel.innerHTML = state.templates.map(t => {
+        const prefix = t.date ? `[${t.date}] ` : '';
+        return `<option value="${escapeHtml(t.id)}" ${t.id === state.activeTemplateId ? 'selected' : ''}>${escapeHtml(prefix + t.name)}</option>`;
+      }).join('');
       document.getElementById('session-date').value = state.sessionDate || todayISO();
     }
 
@@ -1258,6 +1011,7 @@
       exerciseTimers = {};
       state.activeTemplateId = id;
       const tpl = getActiveTemplate();
+      if (tpl.date) state.sessionDate = tpl.date;
       if (tpl.exercises.length) state.selectedTeamExerciseId = tpl.exercises[0].id;
       saveState();
       renderSeanceTab();
@@ -1266,13 +1020,16 @@
 
     function updateSessionDate(val) {
       state.sessionDate = val || todayISO();
+      const tpl = getActiveTemplate();
+      tpl.date = state.sessionDate;
       saveState();
+      renderTemplateSelect();
     }
 
     function createNewTemplate() {
       const name = prompt('Nom de la nouvelle séance préparée :', 'Séance ' + (state.templates.length + 1));
       if (!name || !name.trim()) return;
-      const tpl = { id: uid('tpl'), name: name.trim(), exercises: [] };
+      const tpl = { id: uid('tpl'), name: name.trim(), date: state.sessionDate || todayISO(), exercises: [] };
       state.templates.push(tpl);
       state.activeTemplateId = tpl.id;
       saveState();
@@ -1291,10 +1048,7 @@
     }
 
     function deleteCurrentTemplate() {
-      if (state.templates.length <= 1) {
-        showToast('Vous devez garder au moins une séance');
-        return;
-      }
+      if (state.templates.length <= 1) { showToast('Vous devez garder au moins une séance'); return; }
       const tpl = getActiveTemplate();
       if (!confirm(`Supprimer la séance "${tpl.name}" ?`)) return;
       state.templates = state.templates.filter(t => t.id !== tpl.id);
@@ -1305,39 +1059,31 @@
     }
 
     /* -------- Attendance -------- */
-    function getPresentPlayers() {
-      return state.players.filter(p => state.attendance[p.id] !== false);
-    }
+    function getPresentPlayers() { return state.players.filter(p => state.attendance[p.id] !== false); }
 
     function renderAttendance() {
       const grid = document.getElementById('attendance-grid');
       const presentCount = getPresentPlayers().length;
       document.getElementById('att-badge').textContent = `${presentCount} / ${state.players.length}`;
       document.getElementById('header-present-label').textContent = `${presentCount} / ${state.players.length} présentes`;
-
       grid.innerHTML = state.players.map(p => {
         const checked = state.attendance[p.id] !== false;
         return `
           <label class="att-item ${checked ? 'present' : ''}">
             <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleAttendance('${p.id}', this.checked)" />
             <span>${escapeHtml(p.name)}</span>
-          </label>
-        `;
+          </label>`;
       }).join('');
     }
 
     function toggleAttendance(playerId, isPresent) {
       state.attendance[playerId] = isPresent;
-      saveState();
-      renderAttendance();
-      renderSections();
+      saveState(); renderAttendance(); renderSections();
     }
 
     function setAllAttendance(val) {
       state.players.forEach(p => { state.attendance[p.id] = val; });
-      saveState();
-      renderAttendance();
-      renderSections();
+      saveState(); renderAttendance(); renderSections();
     }
 
     /* -------- Sections & Exercises -------- */
@@ -1345,7 +1091,6 @@
       const tpl = getActiveTemplate();
       const totalMin = tpl.exercises.reduce((acc, e) => acc + (Number(e.durationMin) || 0), 0);
       document.getElementById('total-duration-badge').textContent = `Durée prévue : ${totalMin} min`;
-
       const container = document.getElementById('sections-container');
       const presentPlayers = getPresentPlayers();
 
@@ -1367,21 +1112,18 @@
                 <span style="font-size:10px;font-weight:700;color:#a16207;">
                   ${mode === 'ratio'
                     ? `Note = réussites / ${refVal} × 5`
-                    : (Number(ex.evalTarget) > 0 ? `Barème : ${Number(ex.evalTarget)} = 5★` : `Auto : meilleur score (${refVal || '—'}) = 5★`)}
+                    : (Number(ex.evalTarget) > 0 ? `Barème : ${Number(ex.evalTarget)} = 5★` : `Auto : meilleur (${refVal || '—'}) = 5★`)}
                 </span>
               </div>
-
               <div class="challenge-cfg">
                 <select onchange="updateChallengeConfig('${ex.id}', 'evalMode', this.value)">
                   <option value="ratio" ${mode === 'ratio' ? 'selected' : ''}>Réussites (X / N)</option>
                   <option value="max" ${mode === 'max' ? 'selected' : ''}>Maximum (record)</option>
                 </select>
-                <input type="number" min="1"
-                  value="${ex.evalTarget ? escapeHtml(ex.evalTarget) : ''}"
+                <input type="number" min="1" value="${ex.evalTarget ? escapeHtml(ex.evalTarget) : ''}"
                   placeholder="${mode === 'ratio' ? 'Nb essais (ex: 10)' : 'Palier 5★ (optionnel)'}"
                   onchange="updateChallengeConfig('${ex.id}', 'evalTarget', this.value)" />
               </div>
-
               ${presentPlayers.map(p => {
                 const rawVal = (ex.challengeScores && ex.challengeScores[p.id] !== undefined) ? ex.challengeScores[p.id] : '';
                 const stars = computeExerciseStarScore(ex, p.id);
@@ -1391,22 +1133,16 @@
                     <span style="font-size:13px;font-weight:700;flex:1;">${escapeHtml(p.name)}</span>
                     <div class="score-input-group">
                       <button type="button" class="step-btn" onclick="stepChallengeScore('${ex.id}','${p.id}',-1)">−</button>
-                      <input type="number" min="0" ${maxAttr} class="score-num"
-                        value="${escapeHtml(rawVal)}"
-                        placeholder="—"
+                      <input type="number" min="0" ${maxAttr} class="score-num" value="${escapeHtml(rawVal)}" placeholder="—"
                         onchange="setChallengeRawScore('${ex.id}','${p.id}',this.value)" />
                       <button type="button" class="step-btn" onclick="stepChallengeScore('${ex.id}','${p.id}',1)">+</button>
                       ${mode === 'ratio' ? `<span style="font-size:12px;font-weight:700;color:#92400e;">/ ${refVal}</span>` : ''}
                     </div>
-                    <div class="converted-stars">
-                      ${stars !== null ? `${stars.toFixed(1)} ★` : '—'}
-                    </div>
-                  </div>
-                `;
+                    <div class="converted-stars">${stars !== null ? `${stars.toFixed(1)} ★` : '—'}</div>
+                  </div>`;
               }).join('')}
               ${presentPlayers.length === 0 ? '<div class="muted-text">Aucune joueuse cochée présente.</div>' : ''}
-            </div>
-          ` : '';
+            </div>` : '';
 
           return `
             <div class="exo-card">
@@ -1420,9 +1156,9 @@
                   </div>
                 </div>
                 <div class="row" style="gap:4px;">
-                  <button type="button" class="btn btn-outline btn-sm" onclick="openTeamsForExercise('${ex.id}')" title="Générer équipes">👥</button>
-                  <button type="button" class="btn btn-outline btn-sm" onclick="openExerciseModal('${ex.section}', '${ex.id}')" title="Modifier">✏️</button>
-                  <button type="button" class="btn btn-danger btn-sm" onclick="deleteExercise('${ex.id}')" title="Supprimer">🗑</button>
+                  <button type="button" class="btn btn-outline btn-sm" onclick="openTeamsForExercise('${ex.id}')">👥</button>
+                  <button type="button" class="btn btn-outline btn-sm" onclick="openExerciseModal('${ex.section}', '${ex.id}')">✏️</button>
+                  <button type="button" class="btn btn-danger btn-sm" onclick="deleteExercise('${ex.id}')">🗑</button>
                 </div>
               </div>
               ${ex.instruction ? `<div class="exo-meta"><strong>Consigne :</strong> ${escapeHtml(ex.instruction)}</div>` : ''}
@@ -1439,8 +1175,7 @@
                 <textarea placeholder="Saisir vos observations..." onchange="updateExerciseNote('${ex.id}', this.value)">${escapeHtml(ex.note || '')}</textarea>
               </div>
               ${challengeHtml}
-            </div>
-          `;
+            </div>`;
         }).join('') : `<div class="empty-state">Aucun exercice dans ${sec.label}.</div>`;
 
         return `
@@ -1450,131 +1185,86 @@
               <button type="button" class="btn btn-primary btn-sm" onclick="openExerciseModal('${sec.id}')">+ Exercice</button>
             </div>
             <div class="section-body">${bodyHtml}</div>
-          </div>
-        `;
+          </div>`;
       }).join('');
     }
 
     function updateExerciseNote(exId, val) {
-      const tpl = getActiveTemplate();
-      const ex = tpl.exercises.find(e => e.id === exId);
-      if (!ex) return;
-      ex.note = val;
-      saveState();
+      const ex = getActiveTemplate().exercises.find(e => e.id === exId);
+      if (ex) { ex.note = val; saveState(); }
     }
 
     function updateChallengeConfig(exId, field, value) {
-      const tpl = getActiveTemplate();
-      const ex = tpl.exercises.find(e => e.id === exId);
+      const ex = getActiveTemplate().exercises.find(e => e.id === exId);
       if (!ex) return;
       if (field === 'evalMode') {
         ex.evalMode = value;
-        if (value === 'ratio' && (!ex.evalTarget || Number(ex.evalTarget) <= 0)) {
-          ex.evalTarget = 10;
-        }
-        if (value === 'max') {
-          ex.evalTarget = null;
-        }
+        ex.evalTarget = value === 'ratio' ? (Number(ex.evalTarget) > 0 ? Number(ex.evalTarget) : 10) : null;
       } else if (field === 'evalTarget') {
         const n = Number(value);
         ex.evalTarget = (!value || isNaN(n) || n <= 0) ? (ex.evalMode === 'ratio' ? 10 : null) : n;
       }
-      saveState();
-      renderSections();
+      saveState(); renderSections();
     }
 
     function setChallengeRawScore(exId, playerId, value) {
-      const tpl = getActiveTemplate();
-      const ex = tpl.exercises.find(e => e.id === exId);
+      const ex = getActiveTemplate().exercises.find(e => e.id === exId);
       if (!ex) return;
       if (!ex.challengeScores) ex.challengeScores = {};
-      if (value === '' || value === null || value === undefined) {
-        delete ex.challengeScores[playerId];
-      } else {
+      if (value === '' || value === null || value === undefined) delete ex.challengeScores[playerId];
+      else {
         let num = Math.max(0, Number(value) || 0);
-        if ((ex.evalMode || 'ratio') === 'ratio') {
-          const ref = getExerciseReferenceMax(ex);
-          if (num > ref) num = ref;
-        }
+        if ((ex.evalMode || 'ratio') === 'ratio') num = Math.min(num, getExerciseReferenceMax(ex));
         ex.challengeScores[playerId] = num;
       }
-      saveState();
-      renderSections();
+      saveState(); renderSections();
     }
 
     function stepChallengeScore(exId, playerId, delta) {
-      const tpl = getActiveTemplate();
-      const ex = tpl.exercises.find(e => e.id === exId);
+      const ex = getActiveTemplate().exercises.find(e => e.id === exId);
       if (!ex) return;
       if (!ex.challengeScores) ex.challengeScores = {};
-      const current = (ex.challengeScores[playerId] !== undefined) ? Number(ex.challengeScores[playerId]) : 0;
+      const current = ex.challengeScores[playerId] !== undefined ? Number(ex.challengeScores[playerId]) : 0;
       let next = Math.max(0, current + delta);
-      if ((ex.evalMode || 'ratio') === 'ratio') {
-        const ref = getExerciseReferenceMax(ex);
-        if (next > ref) next = ref;
-      }
+      if ((ex.evalMode || 'ratio') === 'ratio') next = Math.min(next, getExerciseReferenceMax(ex));
       ex.challengeScores[playerId] = next;
-      saveState();
-      renderSections();
+      saveState(); renderSections();
     }
 
     function deleteExercise(exId) {
       if (!confirm('Supprimer cet exercice ?')) return;
       const tpl = getActiveTemplate();
       tpl.exercises = tpl.exercises.filter(e => e.id !== exId);
-      if (exerciseTimers[exId]) {
-        clearInterval(exerciseTimers[exId].intervalId);
-        delete exerciseTimers[exId];
-      }
-      saveState();
-      renderSections();
-      showToast('Exercice supprimé');
+      if (exerciseTimers[exId]) { clearInterval(exerciseTimers[exId].intervalId); delete exerciseTimers[exId]; }
+      saveState(); renderSections(); showToast('Exercice supprimé');
     }
 
     function openTeamsForExercise(exId) {
-      state.selectedTeamExerciseId = exId;
-      saveState();
-      switchTab('equipes');
+      state.selectedTeamExerciseId = exId; saveState(); switchTab('equipes');
     }
 
     /* -------- Exercise Modal -------- */
     function initModalSelects() {
-      document.getElementById('exo-section').innerHTML = SECTIONS.map(s =>
-        `<option value="${s.id}">${s.icon} ${s.label}</option>`
-      ).join('');
-      document.getElementById('exo-skill-cat').innerHTML = SKILL_CATEGORIES.map(c =>
-        `<option value="${c.id}">${c.label}</option>`
-      ).join('');
+      document.getElementById('exo-section').innerHTML = SECTIONS.map(s => `<option value="${s.id}">${s.icon} ${s.label}</option>`).join('');
+      document.getElementById('exo-skill-cat').innerHTML = SKILL_CATEGORIES.map(c => `<option value="${c.id}">${c.label}</option>`).join('');
     }
-
     function toggleChallengeCategoryField() {
-      const sec = document.getElementById('exo-section').value;
-      document.getElementById('exo-challenge-cat-wrap').style.display = (sec === 'defi') ? 'block' : 'none';
+      document.getElementById('exo-challenge-cat-wrap').style.display = (document.getElementById('exo-section').value === 'defi') ? 'block' : 'none';
       updateChallengeTargetLabel();
     }
-
     function updateChallengeTargetLabel() {
       const mode = document.getElementById('exo-eval-mode').value;
-      const lbl = document.getElementById('exo-eval-target-label');
-      const inp = document.getElementById('exo-eval-target');
-      const help = document.getElementById('exo-eval-help');
-      if (mode === 'ratio') {
-        lbl.textContent = "Nb d'essais (N)";
-        inp.placeholder = 'Ex : 10';
-        help.textContent = 'Exemple : si N = 10, un score de 8 réussites donne 4.0 / 5 étoiles.';
-      } else {
-        lbl.textContent = 'Palier 5★ (optionnel)';
-        inp.placeholder = 'Laisser vide = auto';
-        help.textContent = 'Vide : la meilleure performance du jour vaut 5.0★. Sinon : score / palier × 5.';
-      }
+      document.getElementById('exo-eval-target-label').textContent = mode === 'ratio' ? "Nb d'essais (N)" : 'Palier 5★ (optionnel)';
+      document.getElementById('exo-eval-target').placeholder = mode === 'ratio' ? 'Ex : 10' : 'Laisser vide = auto';
+      document.getElementById('exo-eval-help').textContent = mode === 'ratio'
+        ? 'Exemple : si N = 10, un score de 8 réussites donne 4.0 / 5 étoiles.'
+        : 'Vide : la meilleure performance du jour vaut 5.0★. Sinon : score / palier × 5.';
     }
 
     function openExerciseModal(sectionId, exId = null) {
-      const modal = document.getElementById('modal-exercise');
       document.getElementById('exo-edit-id').value = exId || '';
       if (exId) {
-        const tpl = getActiveTemplate();
-        const ex = tpl.exercises.find(e => e.id === exId);
+        const ex = getActiveTemplate().exercises.find(e => e.id === exId);
         if (!ex) return;
         document.getElementById('modal-exo-title').textContent = 'Modifier l’exercice';
         document.getElementById('exo-section').value = ex.section;
@@ -1601,25 +1291,17 @@
         document.getElementById('exo-note').value = '';
       }
       toggleChallengeCategoryField();
-      modal.classList.add('open');
+      document.getElementById('modal-exercise').classList.add('open');
     }
-
-    function closeExerciseModal() {
-      document.getElementById('modal-exercise').classList.remove('open');
-    }
+    function closeExerciseModal() { document.getElementById('modal-exercise').classList.remove('open'); }
 
     function submitExerciseModal() {
       const name = document.getElementById('exo-name').value.trim();
-      if (!name) {
-        showToast('Veuillez saisir un nom d’exercice');
-        return;
-      }
+      if (!name) { showToast('Veuillez saisir un nom d’exercice'); return; }
       const editId = document.getElementById('exo-edit-id').value;
       const tpl = getActiveTemplate();
       const evalMode = document.getElementById('exo-eval-mode').value;
       const rawTarget = document.getElementById('exo-eval-target').value;
-      const evalTarget = rawTarget && Number(rawTarget) > 0 ? Number(rawTarget) : (evalMode === 'ratio' ? 10 : null);
-
       const data = {
         section: document.getElementById('exo-section').value,
         name,
@@ -1629,160 +1311,94 @@
         durationMin: Math.max(1, Number(document.getElementById('exo-duration').value) || 10),
         skillCategory: document.getElementById('exo-skill-cat').value,
         evalMode,
-        evalTarget,
+        evalTarget: rawTarget && Number(rawTarget) > 0 ? Number(rawTarget) : (evalMode === 'ratio' ? 10 : null),
         note: document.getElementById('exo-note').value.trim()
       };
       if (editId) {
         const idx = tpl.exercises.findIndex(e => e.id === editId);
-        if (idx !== -1) {
-          tpl.exercises[idx] = { ...tpl.exercises[idx], ...data };
-          resetExTimer(editId);
-        }
+        if (idx !== -1) { tpl.exercises[idx] = { ...tpl.exercises[idx], ...data }; resetExTimer(editId); }
       } else {
         const ex = { id: uid('ex'), ...data, challengeScores: {} };
         tpl.exercises.push(ex);
         state.selectedTeamExerciseId = ex.id;
       }
-      saveState();
-      closeExerciseModal();
-      renderSections();
+      saveState(); closeExerciseModal(); renderSections();
       showToast(editId ? 'Exercice mis à jour' : 'Exercice ajouté');
     }
 
     /* -------- Unique Multi-Round Team Generator -------- */
     function setTeamSize(size) {
-      state.teamSize = size;
-      saveState();
-      document.querySelectorAll('#size-toggle .size-btn').forEach(b => {
-        b.classList.toggle('active', Number(b.dataset.size) === size);
-      });
+      state.teamSize = size; saveState();
+      document.querySelectorAll('#size-toggle .size-btn').forEach(b => b.classList.toggle('active', Number(b.dataset.size) === size));
     }
-
-    function selectTeamExercise(exId) {
-      state.selectedTeamExerciseId = exId;
-      saveState();
-      renderTeamsRounds();
-    }
-
+    function selectTeamExercise(exId) { state.selectedTeamExerciseId = exId; saveState(); renderTeamsRounds(); }
     function shuffle(arr) {
       const a = arr.slice();
-      for (let i = a.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [a[i], a[j]] = [a[j], a[i]];
-      }
+      for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
       return a;
     }
-
     function partitionTeams(names, size) {
       const teams = [];
-      for (let i = 0; i < names.length; i += size) {
-        teams.push(names.slice(i, i + size).sort((a, b) => a.localeCompare(b)));
-      }
+      for (let i = 0; i < names.length; i += size) teams.push(names.slice(i, i + size).sort((a, b) => a.localeCompare(b)));
       return teams;
     }
-
     function teamKey(team) { return team.join('|'); }
     function pairKey(a, b) { return a < b ? `${a}__${b}` : `${b}__${a}`; }
-
     function scoreCandidate(teams, prevTeamCounts, prevPairCounts) {
-      let exactRepeats = 0;
-      let pairRepeats = 0;
+      let exactRepeats = 0, pairRepeats = 0;
       for (const t of teams) {
         const tk = teamKey(t);
         if (prevTeamCounts[tk]) exactRepeats += prevTeamCounts[tk];
-        for (let i = 0; i < t.length; i++) {
-          for (let j = i + 1; j < t.length; j++) {
-            const pk = pairKey(t[i], t[j]);
-            if (prevPairCounts[pk]) pairRepeats += prevPairCounts[pk];
-          }
+        for (let i = 0; i < t.length; i++) for (let j = i + 1; j < t.length; j++) {
+          const pk = pairKey(t[i], t[j]);
+          if (prevPairCounts[pk]) pairRepeats += prevPairCounts[pk];
         }
       }
       return { exactRepeats, pairRepeats, total: exactRepeats * 1000 + pairRepeats };
     }
-
     function generateOneRound(exId, size) {
       const players = getPresentPlayers().map(p => p.name);
-      if (players.length === 0) return null;
-
-      const existing = state.exerciseRounds[exId] || [];
-      const prevTeamCounts = {};
-      const prevPairCounts = {};
-      existing.forEach(r => {
-        r.teams.forEach(t => {
-          const tk = teamKey(t);
-          prevTeamCounts[tk] = (prevTeamCounts[tk] || 0) + 1;
-          for (let i = 0; i < t.length; i++) {
-            for (let j = i + 1; j < t.length; j++) {
-              const pk = pairKey(t[i], t[j]);
-              prevPairCounts[pk] = (prevPairCounts[pk] || 0) + 1;
-            }
-          }
-        });
-      });
-
-      let best = null;
-      let bestScore = { exactRepeats: Infinity, pairRepeats: Infinity, total: Infinity };
-      const trials = 800;
-      for (let k = 0; k < trials; k++) {
+      if (!players.length) return null;
+      const prevTeamCounts = {}, prevPairCounts = {};
+      (state.exerciseRounds[exId] || []).forEach(r => r.teams.forEach(t => {
+        const tk = teamKey(t); prevTeamCounts[tk] = (prevTeamCounts[tk] || 0) + 1;
+        for (let i = 0; i < t.length; i++) for (let j = i + 1; j < t.length; j++) {
+          const pk = pairKey(t[i], t[j]); prevPairCounts[pk] = (prevPairCounts[pk] || 0) + 1;
+        }
+      }));
+      let best = null, bestScore = { exactRepeats: Infinity, pairRepeats: Infinity, total: Infinity };
+      for (let k = 0; k < 800; k++) {
         const cand = partitionTeams(shuffle(players), size);
         const sc = scoreCandidate(cand, prevTeamCounts, prevPairCounts);
-        if (sc.total < bestScore.total) {
-          best = cand;
-          bestScore = sc;
-          if (sc.total === 0) break;
-        }
+        if (sc.total < bestScore.total) { best = cand; bestScore = sc; if (sc.total === 0) break; }
       }
-
       const round = {
-        id: uid('rnd'),
-        size,
+        id: uid('rnd'), size,
         ts: new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }),
-        teams: best,
-        exactRepeats: bestScore.exactRepeats,
-        pairRepeats: bestScore.pairRepeats
+        teams: best, exactRepeats: bestScore.exactRepeats, pairRepeats: bestScore.pairRepeats
       };
       if (!state.exerciseRounds[exId]) state.exerciseRounds[exId] = [];
       state.exerciseRounds[exId].push(round);
       return round;
     }
-
     function generateTeamRounds(count) {
-      const exId = state.selectedTeamExerciseId;
-      if (!exId) {
-        showToast('Sélectionnez un exercice');
-        return;
-      }
-      if (getPresentPlayers().length === 0) {
-        showToast('Cochez au moins une joueuse présente');
-        return;
-      }
-      for (let i = 0; i < count; i++) {
-        generateOneRound(exId, state.teamSize || 2);
-      }
-      saveState();
-      renderTeamsRounds();
-      renderSections();
+      if (!state.selectedTeamExerciseId) { showToast('Sélectionnez un exercice'); return; }
+      if (!getPresentPlayers().length) { showToast('Cochez au moins une joueuse présente'); return; }
+      for (let i = 0; i < count; i++) generateOneRound(state.selectedTeamExerciseId, state.teamSize || 2);
+      saveState(); renderTeamsRounds(); renderSections();
       showToast(count === 1 ? 'Nouveau tour généré' : `${count} tours générés`);
     }
-
     function deleteRound(exId, roundId) {
       state.exerciseRounds[exId] = (state.exerciseRounds[exId] || []).filter(r => r.id !== roundId);
-      saveState();
-      renderTeamsRounds();
-      renderSections();
+      saveState(); renderTeamsRounds(); renderSections();
     }
-
     function clearExerciseRounds() {
       const exId = state.selectedTeamExerciseId;
       if (!exId || !(state.exerciseRounds[exId] || []).length) return;
       if (!confirm('Effacer tous les tours de cet exercice ?')) return;
       state.exerciseRounds[exId] = [];
-      saveState();
-      renderTeamsRounds();
-      renderSections();
-      showToast('Tours effacés');
+      saveState(); renderTeamsRounds(); renderSections(); showToast('Tours effacés');
     }
-
     function renderTeamsTab() {
       const tpl = getActiveTemplate();
       const sel = document.getElementById('team-exercise-select');
@@ -1790,9 +1406,7 @@
         sel.innerHTML = '<option value="">Aucun exercice dans la séance</option>';
         state.selectedTeamExerciseId = '';
       } else {
-        if (!tpl.exercises.some(e => e.id === state.selectedTeamExerciseId)) {
-          state.selectedTeamExerciseId = tpl.exercises[0].id;
-        }
+        if (!tpl.exercises.some(e => e.id === state.selectedTeamExerciseId)) state.selectedTeamExerciseId = tpl.exercises[0].id;
         sel.innerHTML = tpl.exercises.map(e => {
           const sec = SECTIONS.find(s => s.id === e.section);
           return `<option value="${e.id}" ${e.id === state.selectedTeamExerciseId ? 'selected' : ''}>${sec ? sec.icon + ' ' : ''}${escapeHtml(e.name)}</option>`;
@@ -1802,7 +1416,6 @@
       document.getElementById('team-pool-info').textContent = `Joueuses présentes : ${getPresentPlayers().length}`;
       renderTeamsRounds();
     }
-
     function renderTeamsRounds() {
       const container = document.getElementById('team-rounds-container');
       const exId = state.selectedTeamExerciseId;
@@ -1818,34 +1431,19 @@
         return `
           <div class="round-card">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-              <div>
-                <strong>Tour ${idx + 1}</strong>
-                <span class="muted-text"> · équipes de ${r.size} · ${r.ts}</span>
-              </div>
-              <div class="row" style="gap:6px;">
-                ${badge}
-                <button type="button" class="btn btn-danger btn-sm" onclick="deleteRound('${exId}','${r.id}')">✕</button>
-              </div>
+              <div><strong>Tour ${idx + 1}</strong><span class="muted-text"> · équipes de ${r.size} · ${r.ts}</span></div>
+              <div class="row" style="gap:6px;">${badge}<button type="button" class="btn btn-danger btn-sm" onclick="deleteRound('${exId}','${r.id}')">✕</button></div>
             </div>
-            <div class="team-grid">
-              ${r.teams.map((t, ti) => `
-                <div class="team-chip">
-                  <div class="team-chip-title">Équipe ${ti + 1}</div>
-                  <div class="team-chip-members">${t.map(escapeHtml).join('<br/>')}</div>
-                </div>
-              `).join('')}
-            </div>
-          </div>
-        `;
+            <div class="team-grid">${r.teams.map((t, ti) => `<div class="team-chip"><div class="team-chip-title">Équipe ${ti + 1}</div><div class="team-chip-members">${t.map(escapeHtml).join('<br/>')}</div></div>`).join('')}</div>
+          </div>`;
       }).reverse().join('');
     }
 
-    /* -------- Player Progress (Auto-calculated 0–5 stars from Défi / Challenge) -------- */
+    /* -------- Player Progress -------- */
     function computeAutoStats(playerId) {
       const stats = {};
       SKILL_CATEGORIES.forEach(c => { stats[c.id] = { sum: 0, count: 0, details: [] }; });
-
-      const accumulateFromExercises = (exercises) => {
+      const accumulate = (exercises) => {
         (exercises || []).forEach(ex => {
           if (ex.section === 'defi' && ex.skillCategory && stats[ex.skillCategory]) {
             const starScore = computeExerciseStarScore(ex, playerId);
@@ -1854,31 +1452,25 @@
               stats[ex.skillCategory].count += 1;
               const raw = ex.challengeScores[playerId];
               const ref = getExerciseReferenceMax(ex);
-              stats[ex.skillCategory].details.push(
-                (ex.evalMode || 'ratio') === 'ratio' ? `${raw}/${ref}` : `${raw} (réf. ${ref})`
-              );
+              stats[ex.skillCategory].details.push((ex.evalMode || 'ratio') === 'ratio' ? `${raw}/${ref}` : `${raw} (réf. ${ref})`);
             }
           }
         });
       };
-
-      (state.history || []).forEach(s => accumulateFromExercises(s.exercises));
-      accumulateFromExercises(getActiveTemplate().exercises);
+      (state.history || []).forEach(s => accumulate(s.exercises));
+      accumulate(getActiveTemplate().exercises);
       return stats;
     }
 
     function getAttendancePct(playerId) {
-      const total = state.history.length;
-      if (!total) return null;
+      if (!state.history.length) return null;
       const present = state.history.filter(s => s.presentIds && s.presentIds.includes(playerId)).length;
-      return Math.round((present / total) * 100);
+      return Math.round((present / state.history.length) * 100);
     }
 
     function updatePlayerNote(playerId, val) {
       const p = state.players.find(x => x.id === playerId);
-      if (!p) return;
-      p.note = val;
-      saveState();
+      if (p) { p.note = val; saveState(); }
     }
 
     function renderPlayersProgress() {
@@ -1895,18 +1487,13 @@
             : `<span class="muted-text">Aucun défi enregistré</span>`;
           return `
             <div class="skill-row">
-              <div>
-                <div class="skill-name">${c.label}</div>
-                <div style="margin-top:2px;">${subtitle}</div>
-              </div>
+              <div><div class="skill-name">${c.label}</div><div style="margin-top:2px;">${subtitle}</div></div>
               <div class="star-display">
                 <span class="star-icons">${avgVal !== null ? renderStarString(avgVal) : '<span class="empty">★★★★★</span>'}</span>
                 <span class="star-val">${avgVal !== null ? avgVal.toFixed(1) + '★' : '—'}</span>
               </div>
-            </div>
-          `;
+            </div>`;
         }).join('');
-
         const avg = vals.length ? (vals.reduce((x,y) => x+y, 0) / vals.length).toFixed(1) : '—';
         const attPct = getAttendancePct(p.id);
         return `
@@ -1923,8 +1510,7 @@
               <label>Note du coach</label>
               <textarea placeholder="Points forts, axes de progression..." onchange="updatePlayerNote('${p.id}', this.value)">${escapeHtml(p.note || '')}</textarea>
             </div>
-          </div>
-        `;
+          </div>`;
       }).join('');
     }
 
@@ -1944,29 +1530,39 @@
       };
       state.history.unshift(session);
       saveState();
-      showToast('Séance sauvegardée !');
+      showToast('Séance sauvegardée en local !');
       renderHistory();
     }
 
     function deleteHistorySession(id) {
       if (!confirm('Supprimer cette séance de l’historique ?')) return;
       state.history = state.history.filter(s => s.id !== id);
-      saveState();
-      renderHistory();
-      showToast('Séance supprimée de l’historique');
+      saveState(); renderHistory(); showToast('Séance supprimée de l’historique');
     }
 
     function renderHistory() {
+      const urlInput = document.getElementById('gsheet-url');
+      if (urlInput) urlInput.value = state.googleSheetUrl || '';
+      const badge = document.getElementById('gsheet-status-badge');
+      if (badge) {
+        const ok = Boolean((state.googleSheetUrl || '').trim());
+        badge.textContent = ok ? 'URL configurée' : 'Non connecté';
+        badge.className = 'badge ' + (ok ? 'badge-green' : 'badge-amber');
+      }
+      const lastEl = document.getElementById('gsheet-last-sync');
+      if (lastEl && state.lastSyncAt) {
+        lastEl.textContent = `Dernière synchronisation : ${state.lastSyncAt}`;
+      }
+
       const container = document.getElementById('history-container');
       if (!state.history.length) {
-        container.innerHTML = `<div class="card empty-state">Aucune séance sauvegardée pour le moment.<br/>Appuyez sur <strong>Sauvegarder la séance</strong> en bas de l'onglet Séance.</div>`;
+        container.innerHTML = `<div class="card empty-state">Aucune séance sauvegardée pour le moment.<br/>Appuyez sur <strong>Sauvegarder la séance</strong> ou chargez depuis Google Sheets.</div>`;
         return;
       }
       container.innerHTML = state.history.map(s => {
-        const roundsSummary = s.exercises.map(ex => {
+        const roundsSummary = (s.exercises || []).map(ex => {
           const rs = (s.exerciseRounds && s.exerciseRounds[ex.id]) || [];
-          if (!rs.length) return '';
-          return `<div class="muted-text" style="margin-top:4px;"><strong>${escapeHtml(ex.name)} :</strong> ${rs.length} tour(s) généré(s)</div>`;
+          return rs.length ? `<div class="muted-text" style="margin-top:4px;"><strong>${escapeHtml(ex.name)} :</strong> ${rs.length} tour(s) généré(s)</div>` : '';
         }).join('');
         return `
           <div class="card">
@@ -1977,14 +1573,225 @@
                 <button type="button" class="btn btn-danger btn-sm" onclick="deleteHistorySession('${s.id}')">🗑</button>
               </div>
             </div>
-            <div class="muted-text">Enregistrée le ${escapeHtml(s.savedAt)}</div>
+            <div class="muted-text">Enregistrée le ${escapeHtml(s.savedAt || s.date)}</div>
             <div style="margin-top:6px;font-size:13px;">
-              <strong>Présentes (${s.presentNames.length}/8) :</strong> ${escapeHtml(s.presentNames.join(', ') || 'Aucune')}
+              <strong>Présentes (${(s.presentNames || []).length}/8) :</strong> ${escapeHtml((s.presentNames || []).join(', ') || 'Aucune')}
             </div>
             ${roundsSummary}
-          </div>
-        `;
+          </div>`;
       }).join('');
+    }
+
+    /* -------- Google Sheets / Drive Two-Way Sync -------- */
+    function saveSheetUrl(val) {
+      state.googleSheetUrl = (val || '').trim();
+      saveState();
+      renderHistory();
+      if (state.googleSheetUrl) showToast('URL Google Sheets enregistrée');
+    }
+
+    async function syncFromGoogleSheets() {
+      const url = (state.googleSheetUrl || '').trim();
+      if (!url) {
+        showToast('Collez d’abord votre URL Google Apps Script');
+        switchTab('historique');
+        return;
+      }
+      const btn = document.getElementById('btn-pull-gsheet');
+      if (btn) btn.disabled = true;
+      showToast('Chargement depuis Google Sheets...');
+      try {
+        const resp = await fetch(url + (url.includes('?') ? '&' : '?') + 'action=getAll', { method: 'GET' });
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const data = await resp.json();
+        if (!data || !data.ok) throw new Error((data && data.error) || 'Réponse invalide');
+
+        // 1. Rebuild templates from "Exercices"
+        if (Array.isArray(data.exercices) && data.exercices.length > 0) {
+          const grouped = {};
+          data.exercices.forEach(row => {
+            const date = String(row.Date || todayISO()).slice(0, 10);
+            const name = String(row.Nom_Seance || 'Séance').trim();
+            const key = `${date}__${name}`;
+            if (!grouped[key]) grouped[key] = { id: 'tpl_' + key.replace(/[^a-zA-Z0-9]/g, '_'), name, date, exercises: [] };
+            const secRaw = String(row.Section || 'echauffement').toLowerCase().trim();
+            const validSec = SECTIONS.some(s => s.id === secRaw) ? secRaw : 'echauffement';
+            const modeRaw = String(row.Mode_Eval || 'ratio').toLowerCase().trim() === 'max' ? 'max' : 'ratio';
+            const refNum = Number(row.Reference_Eval);
+            grouped[key].exercises.push({
+              id: 'ex_' + (grouped[key].exercises.length + 1) + '_' + grouped[key].id,
+              order: Number(row.Ordre) || 999,
+              section: validSec,
+              name: String(row.Nom_Exercice || 'Exercice').trim(),
+              instruction: String(row.Consigne || '').trim(),
+              objectiveType: String(row.Type_Objectif || 'reussites').toLowerCase().trim() === 'temps' ? 'temps' : 'reussites',
+              objectiveValue: String(row.Objectif || '').trim(),
+              durationMin: Math.max(1, Number(row.Duree_Min) || 10),
+              skillCategory: SKILL_CATEGORIES.some(c => c.id === row.Competence_Defi) ? row.Competence_Defi : 'passe_haute',
+              evalMode: modeRaw,
+              evalTarget: refNum > 0 ? refNum : (modeRaw === 'ratio' ? 10 : null),
+              note: String(row.Notes_Exercice || '').trim(),
+              challengeScores: {}
+            });
+          });
+          Object.values(grouped).forEach(t => t.exercises.sort((a, b) => a.order - b.order));
+          state.templates = Object.values(grouped).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+          state.activeTemplateId = state.templates[0].id;
+          state.sessionDate = state.templates[0].date || todayISO();
+        }
+
+        // 2. Apply coach notes from "Suivi_Joueuses"
+        if (Array.isArray(data.suivi)) {
+          data.suivi.forEach(row => {
+            const p = state.players.find(x => x.name.toLowerCase() === String(row.Joueuse || '').trim().toLowerCase());
+            if (p && row.Note_Coach !== undefined) p.note = String(row.Note_Coach || '');
+          });
+        }
+
+        // 3. Rebuild history from "Presences" & "Resultats_Defis"
+        const histMap = {};
+        (data.presences || []).forEach(row => {
+          const date = String(row.Date || '').slice(0, 10);
+          const name = String(row.Nom_Seance || 'Séance').trim();
+          const key = `${date}__${name}`;
+          const presentIds = [], presentNames = [];
+          state.players.forEach(p => {
+            const v = row[p.name];
+            if (v === 1 || v === '1' || String(v).toUpperCase() === 'OUI' || v === true) {
+              presentIds.push(p.id); presentNames.push(p.name);
+            }
+          });
+          histMap[key] = {
+            id: 'ses_' + key.replace(/[^a-zA-Z0-9]/g, '_'),
+            date, savedAt: 'Google Sheets', templateName: name,
+            presentIds, presentNames, exercises: [], exerciseRounds: {}
+          };
+        });
+
+        (data.resultats || []).forEach(row => {
+          const date = String(row.Date || '').slice(0, 10);
+          const name = String(row.Nom_Seance || 'Séance').trim();
+          const key = `${date}__${name}`;
+          if (!histMap[key]) {
+            histMap[key] = {
+              id: 'ses_' + key.replace(/[^a-zA-Z0-9]/g, '_'),
+              date, savedAt: 'Google Sheets', templateName: name,
+              presentIds: [], presentNames: [], exercises: [], exerciseRounds: {}
+            };
+          }
+          const ses = histMap[key];
+          const exoName = String(row.Nom_Exercice || 'Défi').trim();
+          const comp = SKILL_CATEGORIES.some(c => c.id === row.Competence) ? row.Competence : 'passe_haute';
+          const mode = String(row.Mode_Eval || 'ratio').toLowerCase().trim() === 'max' ? 'max' : 'ratio';
+          const ref = Number(row.Reference);
+          let ex = ses.exercises.find(e => e.name === exoName && e.section === 'defi');
+          if (!ex) {
+            ex = {
+              id: uid('hex'), section: 'defi', name: exoName, skillCategory: comp,
+              evalMode: mode, evalTarget: ref > 0 ? ref : (mode === 'ratio' ? 10 : null),
+              challengeScores: {}
+            };
+            ses.exercises.push(ex);
+          }
+          const p = state.players.find(x => x.name.toLowerCase() === String(row.Joueuse || '').trim().toLowerCase());
+          if (p && row.Score_Brut !== '' && row.Score_Brut !== undefined && row.Score_Brut !== null) {
+            ex.challengeScores[p.id] = Number(row.Score_Brut);
+          }
+        });
+
+        if (Object.keys(histMap).length > 0) {
+          state.history = Object.values(histMap).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+        }
+
+        state.lastSyncAt = new Date().toLocaleString('fr-FR');
+        saveState();
+        renderSeanceTab();
+        renderPlayersProgress();
+        renderHistory();
+        showToast('Google Sheets synchronisé !');
+      } catch (err) {
+        console.error(err);
+        showToast('Erreur de lecture Google Sheets : ' + err.message);
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    async function sendSessionToGoogleSheets() {
+      const url = (state.googleSheetUrl || '').trim();
+      if (!url) {
+        showToast('Ajoutez d’abord l’URL dans l’onglet Historique');
+        switchTab('historique');
+        return;
+      }
+      const btn = document.getElementById('btn-send-gsheet');
+      if (btn) btn.disabled = true;
+
+      const tpl = getActiveTemplate();
+      const presentPlayers = getPresentPlayers();
+      const presentMap = {};
+      state.players.forEach(p => { presentMap[p.name] = state.attendance[p.id] !== false ? 1 : 0; });
+
+      const defis = [];
+      tpl.exercises.filter(ex => ex.section === 'defi').forEach(ex => {
+        const ref = getExerciseReferenceMax(ex);
+        state.players.forEach(p => {
+          const stars = computeExerciseStarScore(ex, p.id);
+          if (stars !== null) {
+            defis.push({
+              date: state.sessionDate || todayISO(),
+              templateName: tpl.name,
+              challengeName: ex.name,
+              skillCategory: ex.skillCategory,
+              mode: ex.evalMode || 'ratio',
+              playerName: p.name,
+              rawScore: ex.challengeScores[p.id],
+              reference: ref,
+              stars
+            });
+          }
+        });
+      });
+
+      const suivi = state.players.map(p => {
+        const auto = computeAutoStats(p.id);
+        const row = { playerName: p.name, noteCoach: p.note || '' };
+        SKILL_CATEGORIES.forEach(c => {
+          const a = auto[c.id];
+          row[c.id] = a.count > 0 ? Math.round((a.sum / a.count) * 10) / 10 : '';
+        });
+        return row;
+      });
+
+      const payload = {
+        action: 'saveSession',
+        date: state.sessionDate || todayISO(),
+        savedAt: new Date().toLocaleString('fr-FR'),
+        templateName: tpl.name,
+        presentMap,
+        presentNames: presentPlayers.map(p => p.name),
+        exercises: tpl.exercises,
+        defis,
+        suivi,
+        fullState: state
+      };
+
+      try {
+        await fetch(url, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+        state.lastSyncAt = new Date().toLocaleString('fr-FR');
+        saveState();
+        renderHistory();
+        showToast('Envoyé vers Google Sheets / Drive !');
+      } catch (e) {
+        showToast('Erreur lors de l’envoi vers Google Sheets');
+      } finally {
+        if (btn) btn.disabled = false;
+      }
     }
 
     /* -------- Export / Import JSON -------- */
@@ -1994,9 +1801,7 @@
       const a = document.createElement('a');
       a.href = url;
       a.download = `volley_m11_sauvegarde_${todayISO()}.json`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
+      document.body.appendChild(a); a.click(); a.remove();
       URL.revokeObjectURL(url);
       showToast('Export JSON téléchargé');
     }
@@ -2008,17 +1813,11 @@
       reader.onload = () => {
         try {
           const imported = JSON.parse(reader.result);
-          if (!imported.templates || !imported.players) {
-            throw new Error('Format invalide');
-          }
+          if (!imported.templates || !imported.players) throw new Error('Format invalide');
           state = Object.assign(createInitialState(), imported);
-          saveState();
-          renderSeanceTab();
-          renderHistory();
+          saveState(); renderSeanceTab(); renderHistory();
           showToast('Données importées avec succès');
-        } catch (e) {
-          showToast('Erreur : fichier JSON invalide');
-        }
+        } catch (e) { showToast('Erreur : fichier JSON invalide'); }
       };
       reader.readAsText(file);
       event.target.value = '';
@@ -2030,7 +1829,6 @@
       renderSections();
     }
 
-    // Init
     initModalSelects();
     updateHeaderButtons();
     updateGeneralTimerUI();
@@ -2039,3 +1837,4 @@
   </script>
 </body>
 </html>
+```[cite: 4]
